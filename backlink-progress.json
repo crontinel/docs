@@ -1,0 +1,54 @@
+{
+  "current_index": 8,
+  "last_updated": "2026-07-23",
+  "sources": [
+    {
+      "name": "AlternativeTo",
+      "url": "https://alternativeto.net",
+      "status": "blocked",
+      "notes": "Requires registered account to suggest new apps or alternatives. No account available for this cron session."
+    },
+    {
+      "name": "G2 - Cron Monitoring",
+      "url": "https://www.g2.com/categories/cron-monitoring",
+      "status": "blocked",
+      "notes": "Requires G2 account, CAPTCHA bypass, and manual product submission form. Crontinel not yet listed - would need account creation + verification (1-3 business days). Not feasible from automated cron."
+    },
+    {
+      "name": "StackShare",
+      "url": "https://stackshare.io",
+      "status": "blocked",
+      "notes": "Requires creating a free account to submit a new tool at stackshare.io/submit. Not feasible from automated cron without credentials."
+    },
+    {
+      "name": "Product Hunt - Crontinel listing",
+      "url": "https://www.producthunt.com",
+      "status": "blocked",
+      "notes": "No existing Crontinel listing found. Requires Product Hunt account to submit a new product for review. Not feasible from automated cron."
+    },
+    {
+      "name": "Slant - Best cron monitoring tools",
+      "url": "https://www.slant.co/topics/",
+      "status": "blocked",
+      "notes": "Requires registered account to recommend products ('I Recommend' button). No existing cron monitoring topic found on Slant. Not feasible without account."
+    },
+    {
+      "name": "Laravel News - Submit article",
+      "url": "https://laravel-news.com/contribute",
+      "status": "blocked",
+      "notes": "Requires registered account to submit articles. Not feasible from automated cron."
+    },
+    {
+      "name": "GitHub - awesome-cron-monitoring PR",
+      "url": "https://github.com/azmoris-group/awesome-cron-monitoring/pull/1",
+      "status": "done",
+      "notes": "PR created to add Crontinel to the SaaS Services section. Links to crontinel.com. Awaiting merge."
+    },
+    {
+      "name": "SourceForge",
+      "url": "https://sourceforge.net/projects/crontinel/",
+      "status": "done",
+      "notes": "Project created and live. DR 92. Owner: harunrrayhan. Last updated: 2026-07-23."
+    }
+  ]
+}
